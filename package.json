@@ -4,7 +4,7 @@
   "description": "Module to rotate logs of every pm2 application",
   "main": "app.js",
   "dependencies": {
-    "moment-timezone": "0.5.5",
+    "moment-timezone": "0.5.35",
     "node-schedule": "1.1.1",
     "pm2": "latest",
     "pmx": "latest"
